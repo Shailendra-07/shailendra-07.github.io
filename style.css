@@ -890,3 +890,12 @@ footer>a:last-child {
         letter-spacing: -1.8px
     }
 }
+/* ...existing code... */
+
+@media (max-width: 600px) {
+    .visual .float {
+        display: none;
+    }
+}
+
+/* ...existing code... */
